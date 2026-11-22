@@ -10,7 +10,7 @@ declare(strict_types=1);
 
 class Maho_Revolut_Adminhtml_Revolut_ConfigController extends Mage_Adminhtml_Controller_Action
 {
-    public const ADMIN_RESOURCE = 'system/config/payment';
+    public const string ADMIN_RESOURCE = 'system/config/payment';
 
     public const WEBHOOK_EVENT_TYPES = [
         'ORDER_COMPLETED',
